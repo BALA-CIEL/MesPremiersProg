@@ -1,4 +1,3 @@
-
 #include <iostream>
 
 using namespace std;
@@ -32,35 +31,35 @@ int main()
     cout << endl;
 
     // Executer le programme ou afficher un message en fonction de la touche choisie 
-    
+
     switch (toucheSaisie)
     {
     case 1:
-        cout << "Vous avez choisi le programme permettant de calculer le cout d'un abonnement telephonique." << endl;
+        cout << "Vous avez choisi le programme 1." << endl;
         break;
     case 2:
-        cout << "Vous avez choisi le programme permettant de calculer le total d'une caisse." << endl;
+        cout << "Vous avez choisi le programme 2." << endl;
         break;
     case 3:
-        cout << "Vous avez choisi le programme permettant d'afficher le code ASCII d'un caractere." << endl;
+        cout << "Vous avez choisi le programme 3." << endl;
         break;
-    case 4: 
-        cout << "Vous avez choisi le programme permettant d'afficher la table des codes ASCII." << endl;
+    case 4:
+        cout << "Vous avez choisi le programme 4." << endl;
         break;
     case 5:
-        cout << "Vous avez choisi le programme permettant de calculer la taille des variables." << endl;
+        cout << "Vous avez choisi le programme 5." << endl;
         break;
     case 6:
-        cout << "Vous avez choisi le programme permettant d'afficher le jeu de devinette." << endl;
+        cout << "Vous avez choisi le programme 6." << endl;
         break;
     case 7:
-        cout << "Vous avez choisi le programme triangle d'etoiles." << endl;
+        cout << "Vous avez choisi le programme 7." << endl;
         break;
     case 8:
         cout << "Vous avez choisi de fermer le programme." << endl;
         break;
     default:
-        cout << "La touche saisie n'est pas valide." << endl;
+        cout << "La touche saisie ne correspond a aucun choix." << endl;
     }
 
     return EXIT_SUCCESS;
