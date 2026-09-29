@@ -44,7 +44,8 @@ int main()
         Caisse();
         break;
     case 3:
-        cout << "Vous avez choisi le programme 3." << endl;
+        cout << "Vous avez choisi le programme 3." << endl << endl;
+        Caractere();
         break;
     case 4:
         cout << "Vous avez choisi le programme 4." << endl;

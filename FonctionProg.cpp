@@ -111,6 +111,32 @@ void Caisse()
 // Fonction caractère et code ASCII
 void Caractere() {
 
+	// Déclaration des variables
+
+	char caractere;
+	int valeurDecimale;
+
+	// Affichage d'un message d'accueil
+
+	cout << "Bienvenue !\n\n\n";
+
+	// Saisi du caractère 
+
+	cout << "Veuillez saisir le caractere a convertir : ";
+	cin >> caractere;
+	cout << "\n";
+
+	// Conversion du caractère en ASCII
+
+	valeurDecimale = (int)caractere;
+
+	// Affichage du code ASCII en décimal et en héxadécimal
+
+	cout << "Le code ASCII de '" << caractere << "' est :\n\n";
+	cout << "- En decimal : " << dec << valeurDecimale << "\n\n";
+	cout << "- En hexadecimal : " << hex << uppercase << valeurDecimale << endl;
+
+
 }
 
 // Fonction table code ASCII
