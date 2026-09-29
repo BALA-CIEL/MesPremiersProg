@@ -181,6 +181,48 @@ void Table()
 // Fonction de taille des variables 
 void Variable()
 {
+	// Déclaration des variables
+
+	char choix;
+
+	// Affichage d'un message d'accueil
+
+	cout << "Bienvenue ! Determinons ensemble la taille en nombres d'octets des variables réservées en C++ sur votre machine.\n\n\n";
+
+
+	// Affichge d'un message demandant de valider le lancement de l'analyse
+	do {
+
+		cout << "Voulez-vous lancer l'analyse des types de donnees ? (O/N)";
+		cin >> choix;
+		cout << "\n\n";
+
+	} while (choix != 'O' && choix != 'o' && choix != 'N' && choix != 'n');
+
+	if (choix == 'N' || choix == 'n') {
+		cout << "Fermeture du programme. \n";
+		return;
+	}
+
+
+	// En-tête du tableau d'affichage
+
+	cout << "-----------------------------------------\n";
+	cout << "   Table des tailles des variables C++    \n";
+	cout << "-----------------------------------------\n";
+	cout << "   Type de variable | Taille (octets)\n";
+	cout << "-----------------------------------------\n";
+
+
+	// Calcul, génération et affichage de la taille en octets pour chaque type de variable
+
+	cout << "         Char       |       " << sizeof(char) << " octets\n";
+	cout << "         Bool       |       " << sizeof(bool) << " octets\n";
+	cout << "         Int        |       " << sizeof(int) << " octets\n";
+	cout << "         Float      |       " << sizeof(float) << " octets\n";
+	cout << "         Double     |       " << sizeof(double) << " octets\n";
+
+	cout << "-----------------------------------------\n";
 
 }
 

@@ -52,7 +52,8 @@ int main()
         Table();
         break;
     case 5:
-        cout << "Vous avez choisi le programme 5." << endl;
+        cout << "Vous avez choisi le programme 5." << endl << endl;
+        Variable();
         break;
     case 6:
         cout << "Vous avez choisi le programme 6." << endl;
