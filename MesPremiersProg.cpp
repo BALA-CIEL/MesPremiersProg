@@ -40,7 +40,8 @@ int main()
         Estimation();
         break;
     case 2:
-        cout << "Vous avez choisi le programme 2." << endl;
+        cout << "Vous avez choisi le programme 2." << endl << endl;
+        Caisse();
         break;
     case 3:
         cout << "Vous avez choisi le programme 3." << endl;

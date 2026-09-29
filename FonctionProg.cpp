@@ -55,7 +55,56 @@ void Estimation()
 }
 
 // Fonction calcul de caisse
-void Caisse() {
+void Caisse()
+{
+	// Déclaration des variables
+
+	int unCent = 0, deuxCent = 0, cinqCent = 0, dixCent = 0, vingtCent = 0, cinquanteCent = 0, unEuro = 0, deuxEuro = 0;
+	double sommeTotale = 0.00;
+	char choix = 'N';
+
+	// Affichage d'un message d'accueil
+
+	cout << "Bienvenue ! Calculons ensemble la somme des pieces de votre caisse.\n\n\n";
+	do {
+
+		// Saisie du nombre de chaque pièces
+		cout << "Veuillez saisir le nombre de pieces de 1 centime: ";
+		cin >> unCent;
+		cout << "Veuillez saisir le nombre de pieces de 2 centimes : ";
+		cin >> deuxCent;
+		cout << "Veuillez saisir le nombre de pieces de 5 centimes : ";
+		cin >> cinqCent;
+		cout << "Veuillez saisir le nombre de pieces de 10 centimes : ";
+		cin >> dixCent;
+		cout << "Veuillez saisir le nombre de pieces de 20 centimes : ";
+		cin >> vingtCent;
+		cout << "Veuillez saisir le nombre de pieces de 50 centimes : ";
+		cin >> cinquanteCent;
+		cout << "Veuillez saisir le nombre de pieces de 1 euros : ";
+		cin >> unEuro;
+		cout << "Veuillez saisir le nombre de pieces de 2 euros : ";
+		cin >> deuxEuro;
+		cout << "\n\n";
+
+		// Calcul de la somme totale des pièces
+
+		sommeTotale = (0.01 * unCent) + (0.02 * deuxCent) + (0.05 * cinqCent) + (0.1 * dixCent) + (0.2 * vingtCent) + (0.5 * cinquanteCent) + unEuro + (2 * deuxEuro);
+
+		// Affichage de la somme totale
+
+		cout << "Somme totale dans la caisse : " << sommeTotale << " euros\n\n\n";
+
+		// Affichage d'un message demandant si l'on souhaite refaire des calculs ou sortir du programme
+
+		cout << "Souhaitez-vous faire un autre calcul (O / N) : ";
+		cin >> choix;
+		cout << "\n\n";
+
+	} while (choix == 'O' || choix == 'o');
+
+	cout << "Merci d'avoir utilise le programme. Appuyez sur une touche pour quitter." << endl;
+
 
 }
 
