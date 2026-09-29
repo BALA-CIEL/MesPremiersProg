@@ -56,7 +56,8 @@ int main()
         Variable();
         break;
     case 6:
-        cout << "Vous avez choisi le programme 6." << endl;
+        cout << "Vous avez choisi le programme 6." << endl << endl;
+        Jeu();
         break;
     case 7:
         cout << "Vous avez choisi le programme 7." << endl;

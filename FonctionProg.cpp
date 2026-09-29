@@ -229,7 +229,51 @@ void Variable()
 // Fonction jeu de la devinette 
 void Jeu() 
 {
+	// Déclaration des variables
 
+	int valeurMax = 0, proposition = 0, tentatives = 0;
+
+	// Affichage message d'accueil
+
+	cout << "\n                                    --- Bienvenue sur le jeu du nombre mystere ---\n\n\n\n\n";
+
+	// Choix de la valeur max
+
+	cout << "Choisissez la valeur maximale pour cette partie : ";
+	cin >> valeurMax;
+	cout << "\n\n";
+
+	// Initialisation de la fonction rand() avec l'heure actuelle
+
+	srand(time(0));
+
+	// Génération d'un nombre aléatoire entre 0 et la valeur max
+
+	int nombreMystere = rand() % (valeurMax + 1);
+
+	cout << "Le nombre mystere est compris entre 0 et " << valeurMax << ".\n\n";
+
+	do {
+		cout << "Entrez votre proposition : ";
+		cin >> proposition;
+		cout << "\n";
+		tentatives++;
+
+		if (proposition == nombreMystere) {
+			cout << "\nBravo ! Vous avez gagne en " << tentatives << " tentatives !\n\n\n";
+
+		}
+		else if (proposition < nombreMystere) {
+			cout << "C'est plus grand ! (Tentative " << tentatives << ")\n\n";;
+
+		}
+		else {
+			cout << "C'est plus petit ! (Tentative " << tentatives << ")\n\n";
+
+		}
+	} while (proposition != nombreMystere);
+
+	cout << "Appuyer sur une touche pour quitter" << endl;
 }
 
 // Fonction Triangle
