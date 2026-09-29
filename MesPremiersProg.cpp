@@ -48,7 +48,8 @@ int main()
         Caractere();
         break;
     case 4:
-        cout << "Vous avez choisi le programme 4." << endl;
+        cout << "Vous avez choisi le programme 4." << endl << endl;
+        Table();
         break;
     case 5:
         cout << "Vous avez choisi le programme 5." << endl;

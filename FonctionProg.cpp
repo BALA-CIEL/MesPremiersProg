@@ -109,7 +109,8 @@ void Caisse()
 }
 
 // Fonction caractère et code ASCII
-void Caractere() {
+void Caractere()
+{
 
 	// Déclaration des variables
 
@@ -140,21 +141,57 @@ void Caractere() {
 }
 
 // Fonction table code ASCII
-void Table() {
+void Table() 
+{
+	// Déclaration des variables
 
+	int valeurMin = 0, valeurMax = 0;
+	char caractere;
+
+	// Affichage d'un message d'accueil
+
+	cout << "Bienvenue !\n\n\n";
+
+	// Saisie des valeurs limites de la plage ASCII
+
+	cout << "Veuillez saisir la valeur ASCII minimal : ";
+	cin >> valeurMin;
+	cout << "Veuillez saisir la valeur ASCII maximal : ";
+	cin >> valeurMax;
+	cout << "\n\n";
+
+	// En-tête du tableau d'affichage
+
+	cout << "---------------------------------------------------------\n";
+	cout << " Caractere   |   Code Decimal   |   Code Hexadecimal \n";
+	cout << "---------------------------------------------------------\n";
+
+	// Boucle de répétition
+
+	for (caractere = (char)valeurMin; caractere <= (char)valeurMax; caractere++)
+	{
+		cout << "       " << caractere << "     |        " << dec << (int)caractere << "        |           " << hex << uppercase << (int)caractere << "\n";
+		if (caractere == (char)127)
+		{
+			break;
+		}
+	}
 }
 
 // Fonction de taille des variables 
-void Variable() {
+void Variable()
+{
 
 }
 
 // Fonction jeu de la devinette 
-void Jeu() {
+void Jeu() 
+{
 
 }
 
 // Fonction Triangle
-void Triangle() {
+void Triangle() 
+{
 
 }
