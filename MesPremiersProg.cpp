@@ -36,7 +36,8 @@ int main()
     switch (toucheSaisie)
     {
     case 1:
-        cout << "Vous avez choisi le programme 1." << endl;
+        cout << "Vous avez choisi le programme 1." << endl << endl;
+        Estimation();
         break;
     case 2:
         cout << "Vous avez choisi le programme 2." << endl;

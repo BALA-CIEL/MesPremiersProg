@@ -1,7 +1,56 @@
 #include "FonctionProg.h"
+#include <iostream>
+
+using namespace std;
 
 // Fonction estimation du forfait téléphonique
-void Estimation() {
+void Estimation() 
+{
+	// Déclaration et initialisation des constantes (tarifs forfaits) 
+
+	int tarifForfaitA = 2, tarifForfaitB = 4;
+
+	// Déclaration des autres variables (durée des appels, nombre de SMS, cout total)
+
+	int duréeAppels = 0, nombreSms = 0;
+	double coutTotalA = 0.00, coutTotalB = 0.00;
+	char choix = 'N';
+
+	// Affichage d'un message d'accueil 
+
+	cout << "Bienvenue ! Calculons ensemble le cout de votre abonnement telephonique.\n\n\n";
+	do {
+		// Saisie de la durée d'appels en minutes
+
+		cout << "Veuillez saisir votre duree d'appels par mois en minutes : ";
+		cin >> duréeAppels;
+
+		// Saisie du nombre de SMS envoyés par mois
+
+		cout << "Veuillez saisir le nombre de SMS envoyes par mois : ";
+		cin >> nombreSms;
+		cout << "\n\n";
+
+		// Calcul du cout des forfaits A et B : 
+
+		coutTotalA = tarifForfaitA + (0.3 * duréeAppels) + (0.1 * nombreSms);
+		coutTotalB = tarifForfaitB + (0.2 * duréeAppels) + (0.088 * nombreSms);
+
+		// Affichage du prix de chaque forfait
+
+		cout << "Cout du forfait A : " << coutTotalA << "\n";
+		cout << "Cout du forfait B : " << coutTotalB << "\n\n\n";
+
+		// Affichage d'un message demandant si l'on souhaite refaire des estimations ou sortir du programme
+
+		cout << "Souhaitez-vous faire une autre estimation (O/N) :";
+		cin >> choix;
+		cout << "\n\n";
+
+	} while (choix == 'O' || choix == 'o'); // Le programme recommence uniquement si l'utilisateur saisit O ou o
+
+	cout << "Merci d'avoir utilise le programme. Appuyez sur une touche pour quitter.";
+
 
 }
 
