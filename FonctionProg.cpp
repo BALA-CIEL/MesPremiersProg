@@ -279,5 +279,20 @@ void Jeu()
 // Fonction Triangle
 void Triangle() 
 {
+	// Déclaration des variables
+	int taille = 0;
 
+	// Saisie de la taille par l'utilisateur
+	cout << "Saisir la taille du triangle souhaitee : ";
+	if (!(cin >> taille) || taille <= 0) {
+		cout << endl << "Taille invalide." << endl;
+		return ;
+	}
+
+	for (int i = 1; i <= taille; i++) {
+		for (int j = 1; j <= i; j++) {
+			cout << "*";
+		}
+		cout << endl;
+	}
 }

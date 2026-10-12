@@ -60,7 +60,8 @@ int main()
         Jeu();
         break;
     case 7:
-        cout << "Vous avez choisi le programme 7." << endl;
+        cout << "Vous avez choisi le programme 7." << endl << endl;
+        Triangle();
         break;
     case 8:
         cout << "Vous avez choisi de fermer le programme." << endl;
